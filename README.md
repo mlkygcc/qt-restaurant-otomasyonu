@@ -22,7 +22,7 @@ Bu otomasyon sistemi aşağıdaki temel işlevleri sunar:
 * **Raporlama ve Fiş:**
     * Tamamlanan siparişlerin detayları (Tarih, Sipariş No, Ürünler ve Tutar) `satis.txt` dosyasına otomatik olarak kaydedilir.
 
-## 🛠️ Kullanılan Teknolojiler
+## Kullanılan Teknolojiler
 
 * **Dil:** Python 3.13.2
 * **Arayüz:** PySide6 (Qt Designer ile tasarlanmış UI)
@@ -36,7 +36,7 @@ Projeyi bilgisayarınızda çalıştırmak için aşağıdaki adımları izleyin
 1.  **Projeyi İndirin:**
     ```bash
     git clone https://github.com/mlkygcc/qt-restaurant-otomasyonu.git
-    cd restaurant-otomasyonu
+    cd qt-restaurant-otomasyonu
     ```
 
 2.  **Gerekli Kütüphaneleri Yükleyin:**
