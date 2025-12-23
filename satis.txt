@@ -1,0 +1,47 @@
+----------------------------------------
+Sipariþ Tarihi: 2025-11-14 21:14:07
+Sipariþ No: 1306
+
+ Sipariþ Detaylarý 
+  - Kýzartma:       2.0 adet x 110.00 TL
+  - Öðle Yemeði:       3.0 adet x 150.00 TL
+  - Burger:       2.0 adet x 150.00 TL
+  - Pizza:        1.0 adet x 200.00 TL
+  - Cheese Burger: 2.0 adet x 170.00 TL
+  - Ýçecekler:    3.0 adet x 40.00 TL
+
+ Hesap Özeti
+  Ara Toplam:      1630.00 TL
+  Servis Hizmeti:  163.00 TL
+  Alt Toplam:      1793.00 TL
+  KDV Tutarý:      322.74 TL
+  GENEL TOPLAM:    2115.74 TL
+----------------------------------------
+Sipariþ Tarihi: 2025-11-14 22:56:05
+Sipariþ No: 1737
+
+ Sipariþ Detaylarý 
+  - Öðle Yemeði:  2.0 adet x 150.00 TL
+  - Ýçecekler:    3.0 adet x 50.00 TL
+
+ Hesap Özeti
+  Ara Toplam:      450.00 TL
+  Servis Hizmeti:  45.00 TL
+  Alt Toplam:      495.00 TL
+  KDV Tutarý:      89.10 TL
+  GENEL TOPLAM:    584.10 TL
+----------------------------------------
+Sipariþ Tarihi: 2025-11-14 22:58:08
+Sipariþ No: 804
+
+ Sipariþ Detaylarý 
+  - Kýzartma:     2.0 adet x 110.00 TL
+  - Burger:   3.0 adet x 150.00 TL
+  - Cheese Burger:    2.0 adet x 170.00 TL
+
+ Hesap Özeti
+  Ara Toplam:      1010.00 TL
+  Servis Hizmeti:  101.00 TL
+  Alt Toplam:      1111.00 TL
+  KDV Tutarý:      199.98 TL
+  GENEL TOPLAM:    1310.98 TL
